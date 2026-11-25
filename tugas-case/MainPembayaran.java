@@ -2,12 +2,10 @@ public class MainPembayaran {
     public static void main(String[] args) {
 
         // Membuat objek pembayaran transfer
-        PembayaranTransfer transfer =
-                new PembayaranTransfer("TRX001");
+        PembayaranTransfer transfer = new PembayaranTransfer("TRX001");
 
         // Membuat objek pembayaran e-wallet
-        PembayaranEWallet ewallet =
-                new PembayaranEWallet("TRX002");
+        PembayaranEWallet ewallet = new PembayaranEWallet("TRX002");
 
         // Pengujian method overloading
         System.out.println("=== PERHITUNGAN PEMBAYARAN ===");

@@ -10,7 +10,6 @@ public class Pegawai5 {
 
     // Method pengajuan izin pegawai umum
     public void ajukanIzinAbsen() {
-        System.out.println("Pegawai " + nama +
-                " mengajukan izin absen.");
+        System.out.println("Pegawai " + nama + " mengajukan izin absen.");
     }
 }
